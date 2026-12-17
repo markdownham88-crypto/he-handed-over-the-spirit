@@ -1,6 +1,10 @@
 # He Handed Over the Spirit · Harnessed Lightning
 
-A vatic-scholastic interrogation of John Behr's *John the Theologian and his Paschal Gospel* (OUP 2019), in five volumes carried whole (239,038 words). The governing thesis: in Behr the Spirit is *exegetically present, theologically self-subordinating, structurally indispensable*.
+![Paschal fire at the mercy seat: the cross enthroned above the kapporet, between the wings of the cherubim, the Spirit handed down as fire onto the seat](img/paschal-fire.jpg)
+
+*Paschal fire at the mercy seat* (John 19:30; Exodus 25:22; Matthew 27:51)
+
+A vatic-scholastic interrogation of John Behr's *John the Theologian and his Paschal Gospel* (OUP 2019), in five volumes carried whole (239,042 words). The governing thesis: in Behr the Spirit is *exegetically present, theologically self-subordinating, structurally indispensable*.
 
 **Read it:** https://markdownham88-crypto.github.io/he-handed-over-the-spirit/
 
